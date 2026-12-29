@@ -1,0 +1,108 @@
+{
+  "id": "tshirt_003",
+  "name_ms": "T-shirt khaki",
+  "category": "t_shirt",
+  "color": "khaki",
+  "neckline": "crew_neck",
+  "sleeve": "short",
+  "view": "front",
+  "fit": null,
+  "brand": null,
+  "size_chart": null,
+  "original": {
+    "image": "original.png",
+    "mask": "mask.png",
+    "width": 200,
+    "height": 267,
+    "bbox_xywh": [
+      24,
+      56,
+      153,
+      154
+    ],
+    "area_px": 15659,
+    "anchors_xy": {
+      "neck_left": [
+        83,
+        58
+      ],
+      "neck_right": [
+        116,
+        58
+      ],
+      "shoulder_left": [
+        53,
+        80
+      ],
+      "shoulder_right": [
+        146,
+        79
+      ],
+      "underarm_left": [
+        58,
+        145
+      ],
+      "underarm_right": [
+        141,
+        145
+      ],
+      "hem_left": [
+        58,
+        207
+      ],
+      "hem_right": [
+        141,
+        208
+      ]
+    },
+    "image_sha256": "9ead2f20d0c983cfbf044fea0442b6b4a659ad36f27a29c5299caf5af22ac06e"
+  },
+  "ai_preview": {
+    "image": "transparent.png",
+    "mask": "transparent_mask.png",
+    "width": 1263,
+    "height": 1246,
+    "bbox_xywh": [
+      105,
+      91,
+      1047,
+      1073
+    ],
+    "area_px": 739743,
+    "anchors_xy": {
+      "neck_left": [
+        505,
+        94
+      ],
+      "neck_right": [
+        747,
+        94
+      ],
+      "shoulder_left": [
+        279,
+        293
+      ],
+      "shoulder_right": [
+        976,
+        293
+      ],
+      "underarm_left": [
+        337,
+        706
+      ],
+      "underarm_right": [
+        911,
+        706
+      ],
+      "hem_left": [
+        329,
+        1159
+      ],
+      "hem_right": [
+        919,
+        1159
+      ]
+    },
+    "image_sha256": "2d6b022c19ddc663032d17fbfac1ee2e9c2f9e5a8f774e04a877efad59ecc9a1"
+  }
+}

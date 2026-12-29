@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FitLab · Bilik persalinan maya</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.svg">
+</head>
+<body>
+<header><div class="bar">
+<div class="brand"><img src="logo.svg" alt="" width="38" height="38">FitLab</div>
+<span class="sep"></span><span class="subtitle">Bilik persalinan maya</span>
+<button class="guide" id="help"><i data-icon="help"></i>Cara guna</button>
+</div></header>
+<main>
+<section id="studio" aria-label="Pratonton baju">
+ <div class="modes"><button id="product" aria-pressed="true"><i data-icon="shirt"></i>Produk</button><button id="model" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg>3D</button><button id="camMode" aria-pressed="false"><i data-icon="camera"></i>Kamera</button></div>
+ <button class="circle" id="expand" aria-label="Besarkan paparan"><i data-icon="expand"></i></button>
+ <div class="display"><img id="hero" alt="" src="dataset/tshirt_001/transparent.png"></div>
+ <video playsinline muted hidden></video><canvas id="live" hidden></canvas>
+ <canvas id="demo" width="840" height="880" aria-label="Pratonton baju 3D" hidden></canvas>
+ <div id="rotate" hidden>
+  <button id="spin" title="Putar automatik" aria-label="Putar automatik" aria-pressed="false">▶</button>
+  <input type="range" min="0" max="360" step="1" value="0" id="yaw" aria-label="Putar 360 darjah">
+  <output id="degrees" for="yaw">0°</output>
+  <button id="straight">Depan</button><button id="reverse">Belakang</button>
+ </div>
+ <button class="circle" id="prev" aria-label="Baju sebelumnya"><i data-icon="prev"></i></button>
+ <button class="circle" id="next" aria-label="Baju seterusnya"><i data-icon="next"></i></button>
+ <div id="dots"></div>
+ <div id="tracker" hidden></div>
+ <div id="adjust" hidden><button id="facing" title="Tukar arah baju antara automatik, depan dan belakang">Arah · Auto</button><button id="tune" aria-expanded="false" aria-controls="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg>Laras baju</button></div>
+ <div id="settings" hidden>
+ <label>Lebar<input type="range" min="75" max="135" id="width" value="100"><output id="widthOut"></output></label>
+ <label>Panjang<input type="range" min="75" max="135" id="length" value="100"><output id="lengthOut"></output></label>
+ <label>Naik / turun<input type="range" min="-25" max="25" id="height" value="0"><output id="heightOut"></output></label>
+ <div><button id="resetFit">Set semula</button><button id="done">Siap</button></div>
+ </div>
+</section>
+<section class="side">
+ <div class="kicker"><b></b> KOLEKSI HARIAN</div>
+ <h1 id="title" aria-live="polite">T-shirt Navy</h1>
+ <div class="detail"><span id="swatch"></span><span id="color"></span><span class="dot"></span><span id="neck"></span><span class="dot"></span>Lengan pendek</div>
+ <div class="row"><h2>Pilih baju</h2><span id="count"></span></div>
+ <div id="choices"></div>
+ <div class="divider"></div>
+ <div class="row"><h2>Pilih saiz</h2><button class="link" id="chartBtn"><i data-icon="ruler"></i>Carta saiz</button></div>
+ <div id="sizes"></div>
+ <div class="measure" id="measure"></div>
+  <section id="scanPanel" hidden>
+ <div class="scanRow"><strong>Saiz melalui kamera</strong><button id="rescan" hidden>Imbas semula</button></div>
+ <div id="setupScan">
+ <label for="stature">Tinggi badan (cm)</label>
+ <div class="scanRow"><input id="stature" type="number" min="100" max="240" required placeholder="cth. 170"><button id="beginScan">Imbas saiz</button></div>
+ <small>Letak kamera tegak setinggi pinggang. Pastikan seluruh badan kelihatan dan berdiri seorang.</small>
+ </div>
+ <div id="scanNote" role="status"></div>
+ <div id="styleCards"></div>
+ <small>Anggaran bahu berdasarkan tinggi dan carta contoh. Semak lilitan dada dengan pita sebelum membeli.</small>
+ </section>
+<button id="suggest"><i data-icon="spark"></i><span id="result">Cari saiz saya</span><i data-icon="next"></i></button>
+ 
+ <button class="primary" id="try"><i data-icon="camera"></i><span id="tryLabel">Buka kamera & imbas saiz</span></button>
+ <p class="privacy"><i data-icon="lock"></i>Video diproses pada peranti ini sahaja.</p>
+ <p id="error" role="alert" hidden></p>
+</section>
+</main>
+
+<dialog id="guide">
+<button class="close" aria-label="Tutup"><i data-icon="close"></i></button>
+<h2>Cara guna FitLab</h2>
+<ol>
+<li><b>Pilih baju.</b> Tekan gambar kecil atau guna butang kiri dan kanan untuk tukar baju.</li>
+<li><b>Cari saiz saya.</b> Masukkan lilitan dada dalam cm dan pilih potongan. Carta contoh ini untuk ujian sahaja.</li>
+<li><b>Cuba secara langsung.</b> Benarkan akses kamera dan berdiri menghadap skrin sehingga bahu dan pinggang kelihatan. Tekan dada pada skrin untuk pilih pemakai. Jika kamera tersalah arah, tekan Arah untuk pilih Depan atau Belakang.</li>
+<li><b>Laras paparan.</b> Tekan Laras baju untuk ubah lebar, panjang dan kedudukan. Seret baju dalam tab 3D untuk putaran 360° atau tekan Belakang. Pilih Produk untuk mematikan kamera.</li>
+</ol>
+<p class="note">Bentuk sisi dan belakang dianggarkan daripada foto depan. Untuk hasil terbaik, pakai baju asas yang polos, pastikan bahu dan pinggul kelihatan dan pusing perlahan. Bahagian pakaian asal mungkin masih kelihatan. Imbas saiz menganggarkan lebar bahu. Video tidak dirakam.</p>
+</dialog>
+<dialog id="chart">
+<button class="close" aria-label="Tutup"><i data-icon="close"></i></button>
+<h2>Carta saiz</h2><p id="chartTitle"></p>
+<div class="tableWrap"><table><thead><tr><th>Saiz</th><th>Dada</th><th>Bahu</th><th>Panjang</th><th>Lengan</th></tr></thead><tbody></tbody></table></div>
+<p>Semua ukuran baju dalam cm. Dada merujuk kepada lilitan penuh baju. Tekan baris untuk pilih saiz.</p>
+<p class="note">Data contoh sahaja. Semak carta penjual sebelum membeli.</p>
+</dialog>
+<dialog id="finder">
+<button class="close" aria-label="Tutup"><i data-icon="close"></i></button>
+<h2>Cari saiz saya</h2><p id="finderTitle"></p>
+<form>
+<label for="chest">Lilitan dada badan (cm)</label>
+<input id="chest" type="number" inputmode="decimal" min="1" max="300" step="0.1" placeholder="Contoh 94" required>
+<p class="hint">Ukur keliling bahagian dada yang paling lebar dengan pita mendatar, tanpa mengetatkannya.</p>
+<fieldset><legend>Potongan pilihan</legend>
+<div class="fits"><label><input type="radio" name="fit" value="6">Kemas</label><label><input type="radio" name="fit" value="12" checked>Biasa</label><label><input type="radio" name="fit" value="20">Longgar</label></div></fieldset>
+<p class="note">Anggaran berdasarkan carta contoh. Kamera tidak mengukur lilitan dada.</p>
+<div id="answer" aria-live="polite"></div>
+<button class="primary" type="submit">Semak saiz</button>
+<button id="clear" type="button" hidden>Padam ukuran</button>
+</form>
+</dialog>
+<script type="module" src="app.mjs"></script>
+</body></html>
+
+

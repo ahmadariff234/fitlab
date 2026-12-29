@@ -1,0 +1,108 @@
+{
+  "id": "shirt_002",
+  "name_ms": "Kemeja hitam",
+  "category": "button_up_shirt",
+  "color": "black",
+  "neckline": "button_down_collar",
+  "sleeve": "short",
+  "view": "front",
+  "fit": null,
+  "brand": null,
+  "size_chart": null,
+  "original": {
+    "image": "original.png",
+    "mask": "mask.png",
+    "width": 600,
+    "height": 800,
+    "bbox_xywh": [
+      103,
+      193,
+      398,
+      419
+    ],
+    "area_px": 105412,
+    "anchors_xy": {
+      "neck_left": [
+        249,
+        210
+      ],
+      "neck_right": [
+        342,
+        210
+      ],
+      "shoulder_left": [
+        174,
+        258
+      ],
+      "shoulder_right": [
+        419,
+        256
+      ],
+      "underarm_left": [
+        190,
+        404
+      ],
+      "underarm_right": [
+        409,
+        398
+      ],
+      "hem_left": [
+        176,
+        574
+      ],
+      "hem_right": [
+        416,
+        578
+      ]
+    },
+    "image_sha256": "f4d291cdb0f561cee2ce8e62f86f1750d19d80fc127fd3aadbb6bb8dfb8c672a"
+  },
+  "ai_preview": {
+    "image": "transparent.png",
+    "mask": "transparent_mask.png",
+    "width": 1086,
+    "height": 1448,
+    "bbox_xywh": [
+      57,
+      218,
+      972,
+      1039
+    ],
+    "area_px": 651635,
+    "anchors_xy": {
+      "neck_left": [
+        425,
+        258
+      ],
+      "neck_right": [
+        661,
+        258
+      ],
+      "shoulder_left": [
+        238,
+        380
+      ],
+      "shoulder_right": [
+        846,
+        379
+      ],
+      "underarm_left": [
+        274,
+        748
+      ],
+      "underarm_right": [
+        812,
+        739
+      ],
+      "hem_left": [
+        234,
+        1174
+      ],
+      "hem_right": [
+        841,
+        1177
+      ]
+    },
+    "image_sha256": "1e92b9d0a0bd365fc145078ea8cbeec14c277ad3069d573942afa8c9a3a07e5f"
+  }
+}

@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.env*
+!.env.telegram.example
+*.sqlite*
+*.db
+*.exe
+*.zip
+QR-pendaftaran.png
+pautan-pendaftaran.txt
+/dist/vendor/outfit.tflite

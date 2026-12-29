@@ -1,0 +1,108 @@
+{
+  "id": "tshirt_001",
+  "name_ms": "T-shirt biru navy",
+  "category": "t_shirt",
+  "color": "navy",
+  "neckline": "crew_neck",
+  "sleeve": "short",
+  "view": "front",
+  "fit": null,
+  "brand": null,
+  "size_chart": null,
+  "original": {
+    "image": "original.png",
+    "mask": "mask.png",
+    "width": 369,
+    "height": 492,
+    "bbox_xywh": [
+      64,
+      143,
+      244,
+      210
+    ],
+    "area_px": 33512,
+    "anchors_xy": {
+      "neck_left": [
+        156,
+        144
+      ],
+      "neck_right": [
+        205,
+        144
+      ],
+      "shoulder_left": [
+        109,
+        183
+      ],
+      "shoulder_right": [
+        256,
+        182
+      ],
+      "underarm_left": [
+        118,
+        279
+      ],
+      "underarm_right": [
+        251,
+        279
+      ],
+      "hem_left": [
+        121,
+        348
+      ],
+      "hem_right": [
+        250,
+        345
+      ]
+    },
+    "image_sha256": "2ba5658418ffc75ca4278ec3bf09fe5df5703dfc6a1fc7d7d069c41ca13ae517"
+  },
+  "ai_preview": {
+    "image": "transparent.png",
+    "mask": "transparent_mask.png",
+    "width": 1312,
+    "height": 1199,
+    "bbox_xywh": [
+      57,
+      94,
+      1196,
+      1021
+    ],
+    "area_px": 811997,
+    "anchors_xy": {
+      "neck_left": [
+        528,
+        96
+      ],
+      "neck_right": [
+        785,
+        96
+      ],
+      "shoulder_left": [
+        275,
+        291
+      ],
+      "shoulder_right": [
+        1036,
+        291
+      ],
+      "underarm_left": [
+        325,
+        755
+      ],
+      "underarm_right": [
+        988,
+        755
+      ],
+      "hem_left": [
+        330,
+        1107
+      ],
+      "hem_right": [
+        976,
+        1107
+      ]
+    },
+    "image_sha256": "b8e915695001e0eb0bc257b0ed3fc3666f396b6215cea8e7686aaadb553b2eeb"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "tshirt_001",
+      "name_ms": "T-shirt biru navy",
+      "category": "t_shirt",
+      "metadata": "tshirt_001/metadata.json",
+      "original": "tshirt_001/original.png",
+      "mask": "tshirt_001/mask.png",
+      "ai_preview": "tshirt_001/transparent.png",
+      "ai_preview_mask": "tshirt_001/transparent_mask.png"
+    },
+    {
+      "id": "shirt_002",
+      "name_ms": "Kemeja hitam",
+      "category": "button_up_shirt",
+      "metadata": "shirt_002/metadata.json",
+      "original": "shirt_002/original.png",
+      "mask": "shirt_002/mask.png",
+      "ai_preview": "shirt_002/transparent.png",
+      "ai_preview_mask": "shirt_002/transparent_mask.png"
+    },
+    {
+      "id": "tshirt_003",
+      "name_ms": "T-shirt khaki",
+      "category": "t_shirt",
+      "metadata": "tshirt_003/metadata.json",
+      "original": "tshirt_003/original.png",
+      "mask": "tshirt_003/mask.png",
+      "ai_preview": "tshirt_003/transparent.png",
+      "ai_preview_mask": "tshirt_003/transparent_mask.png"
+    }
+  ]
+}
